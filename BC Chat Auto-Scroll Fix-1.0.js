@@ -15,6 +15,7 @@
 // ==/UserScript==
 
 (function () {
+  if (window.__bcAutoScroll) return; window.__bcAutoScroll = 1;
   'use strict';
 
   const LOG_ID = 'TextAreaChatLog';
