@@ -4,12 +4,11 @@
 // @version      1.0
 // @description  Scrolls the Bondage Club chat log down when a new message arrives (unless you scrolled up to read)
 // @match        https://www.bondageprojects.elementfx.com/*/BondageClub/
-// @match        https://bondageprojects.elementfx.com/*
-// @match        https://www.bondageprojects.com/*
-// @match        https://bondage-europe.com/*
-// @match        https://www.bondage-europe.com/*
-// @match        https://bondage-asia.com/*
-// @match        https://www.bondage-asia.com/*
+// @match https://*.bondageprojects.elementfx.com/R*/*
+// @match https://*.bondage-europe.com/R*/*
+// @match https://*.bondageeurope.com/R*/*
+// @match https://*.bondageprojects.com/R*/*
+// @match https://*.bondage-asia.com/club/R*
 // @grant        none
 // @run-at       document-idle
 // ==/UserScript==
