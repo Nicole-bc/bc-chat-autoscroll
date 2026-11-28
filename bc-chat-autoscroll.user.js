@@ -1,6 +1,6 @@
 // ==UserScript==
 // @name         BC Chat Auto-Scroll Fix
-// @namespace    niklas.bc
+// @namespace    Nicole-bc
 // @version      1.0
 // @description  Scrolls the Bondage Club chat log down when a new message arrives (unless you scrolled up to read)
 // @match        https://www.bondageprojects.elementfx.com/*/BondageClub/
